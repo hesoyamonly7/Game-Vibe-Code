@@ -1,0 +1,6 @@
+{
+  "name": "Yudistira: Time Quest",
+  "description": "2D Pixel Platformer Adventure",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

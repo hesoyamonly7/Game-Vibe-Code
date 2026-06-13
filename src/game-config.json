@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Yudistira: Time Quest",
+    "version": "2.0.0",
+    "theme": "Ancient Forest Mythology"
+  },
+  "player": {
+    "name": "Yudistira",
+    "max_health": 3,
+    "attack_type": "Kalimasada Sacred Rune"
+  },
+  "cutscene_intro": [
+    {
+      "speaker": "Yudistira",
+      "dialog": "Hah... Dimana aku? Udara ini dipenuhi aroma lumut purba dan rahasia dedaunan."
+    },
+    {
+      "speaker": "Forest Scribe",
+      "dialog": "Seorang penjelajah asing! Kau telah melintasi gerbang waktu menuju Hutan Larangan Amarta."
+    },
+    {
+      "speaker": "Yudistira",
+      "dialog": "Hutan Larangan?! Aku harus menghadapi Sengkuni Warden untuk memulihkan alir waktu."
+    }
+  ],
+  "boss_level": {
+    "name": "Sengkuni Warden",
+    "hp": 500,
+    "reward_code": "FORESTARCANA"
+  }
+}
